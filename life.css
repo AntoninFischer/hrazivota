@@ -1,0 +1,59 @@
+body {
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#gridContainer {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #eee;
+  cursor: pointer;
+}
+
+td.dead {
+  background-color: white;
+}
+
+td.live {
+  background-color: #333; /* Černá pro živé buňky */
+}
+
+.controls {
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 0 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #e0e0e0;
+}
